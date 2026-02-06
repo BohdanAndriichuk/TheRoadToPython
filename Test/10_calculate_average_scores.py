@@ -1,5 +1,4 @@
 def calculate_average_scores(data):
-    avarage_scores = 0
     new_data = {}
     for key, values in data.items():
         if len(values) > 0:
