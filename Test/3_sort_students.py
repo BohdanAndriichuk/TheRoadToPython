@@ -6,10 +6,11 @@ students = [
 ]
 
 def sort_students(students):
-    list_of_students = []
+    list_of_students = [] #list of students with grade >= 80
     for student in students:
         if student["grade"] >= 80:
             list_of_students.append(student["name"])
     return list_of_students
+
 print(sort_students(students))
         
