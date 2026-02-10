@@ -1,9 +1,10 @@
 def buble(numbers:list):
-    buble_list=[]
-    for index in range(len(numbers)-1):
-        buble_list.append(numbers[index+1])
-    buble_list.append(numbers[0])
-    return buble_list
+    temp=numbers[0]
+    len_nums=len(numbers)
+    for index in range(len_nums-1):
+        numbers[index]=numbers[index+1]
+    numbers[len_nums-1]=temp
+    return numbers
 
 a=[1, 2, 3, 4]
 print(buble(a))
