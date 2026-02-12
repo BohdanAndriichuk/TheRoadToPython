@@ -1,14 +1,16 @@
 def max_len_substr(s:str):
     substr=set()
-    left=right=0
+    left=0
+    max_len=0
 
     for right,ch in enumerate(s):
-        while ch in substr and left<right:
-            substr.remove(ch)
+        while ch in substr:
+            substr.remove(s[left])
             left+=1
 
         substr.add(ch)
-        max_len=max(len(substr),right-left+1)
+        max_len=max(max_len,right-left+1)
+        print(substr)
     return max_len
 
 print(max_len_substr("abcabcdbb"))
